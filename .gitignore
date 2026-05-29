@@ -1,0 +1,68 @@
+﻿# Build outputs
+bin/
+obj/
+*.exe
+*.dll
+*.exe.config
+*.dll.config
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+*.csproj.user
+*.resx
+*.resources
+
+# Package references
+packages/
+*.nupkg
+
+# Debug files
+*.pdb
+*.cache
+*.tmp
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+*.txt.log
+
+# Publishing
+publish/
+PublishProfiles/
+
+# Test results
+TestResults/
+*.trx
+
+# Code coverage
+*.coverage
+*.coveragexml
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# User settings
+launchSettings.json
+appsettings.Development.json
